@@ -1,4 +1,4 @@
-# Warehouse Management Software
+# Warehouse Management System
 
 DBMS Capstone Project - 3rd Semester
 
